@@ -1,0 +1,12 @@
+# Ignore everything
+*
+
+!*/
+
+# But include these specific files
+!solution.cpp
+!input.txt
+!input_test.txt
+
+# Don't ignore .gitignore itself
+!.gitignore
